@@ -1,0 +1,6 @@
+{
+  "name": "CAT BITE",
+  "description": "A 2D fantasy physics siege game featuring projection cats and destructible fortresses under realistic climate stages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
